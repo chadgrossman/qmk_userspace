@@ -1,0 +1,5 @@
+KEY_OVERRIDE_ENABLE = yes
+COMBO_ENABLE        = yes
+CAPS_WORD_ENABLE    = yes
+MOUSEKEY_ENABLE     = no
+RGBLIGHT_ENABLE     = no
