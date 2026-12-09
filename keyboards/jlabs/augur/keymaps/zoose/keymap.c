@@ -11,15 +11,15 @@
 
 #define TERMNL C(KC_GRV)
 
-#define HRM_A    CTL_T(KC_A)
+#define HRM_A    SFT_T(KC_A)
 #define HRM_S    ALT_T(KC_S)
 #define HRM_D    GUI_T(KC_D)
-#define HRM_F    SFT_T(KC_F)
+#define HRM_F    CTL_T(KC_F)
 
-#define HRM_J    SFT_T(KC_J)
+#define HRM_J    CTL_T(KC_J)
 #define HRM_K    GUI_T(KC_K)
 #define HRM_L    ALT_T(KC_L)
-#define HRM_SCLN CTL_T(KC_SCLN)
+#define HRM_SCLN SFT_T(KC_SCLN)
 
 #define MSK_HME LT(QWR, KC_LEFT) // Tap: left  | Long-tap: start of line.
 #define MSK_BTM LT(QWR, KC_DOWN) // Tap: down  | Long-tap: end   of doc.
@@ -37,10 +37,10 @@ KC_LSFT, KC_Z, KC_X, KC_C, KC_V, KC_B, KC_N, KC_M, KC_COMM, KC_DOT, MEH_T(KC_SLS
 KC_LCTL, KC_LALT, KC_LGUI, LT_SPC, KC_RGUI, MO(FUN), KC_HYPR
   ),
   [HHK] = LAYOUT_60_ansi_tsangan_split_bs_rshift(
-KC_TRNS, KC_F1, KC_F2, KC_F3, KC_F4, KC_F5, KC_F6, KC_F7, KC_F8, KC_F9, KC_F10, KC_F11, KC_F12, KC_INS, KC_DEL,
-KC_CAPS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_PSCR, KC_SCRL, KC_PAUS, KC_UP, KC_TRNS, KC_BSPC,
+KC_TRNS, KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,  KC_F11,  KC_F12,  KC_INS,  KC_DEL,
+KC_CAPS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_PSCR, KC_SCRL, KC_PAUS, KC_UP,   KC_TRNS, KC_BSPC,
 KC_TRNS, KC_VOLD, KC_VOLU, KC_MUTE, KC_TRNS, KC_TRNS, KC_PAST, KC_PSLS, KC_HOME, KC_PGUP, KC_LEFT, KC_RGHT, KC_PENT,
-KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_PPLS, KC_PMNS, KC_END, KC_PGDN, KC_DOWN, KC_TRNS, KC_TRNS,
+KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_PPLS, KC_PMNS, KC_END,  KC_PGDN, KC_DOWN, KC_TRNS, KC_TRNS,
 KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS
   ),
   [FUN] = LAYOUT_60_ansi_tsangan_split_bs_rshift(
@@ -51,10 +51,10 @@ KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
 KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS
   ),
   [NAV] = LAYOUT_60_ansi_tsangan_split_bs_rshift(
-KC_TRNS, KC_TRNS, KC_LBRC, KC_LCBR, KC_LPRN, KC_AMPR, KC_EQL, KC_RPRN, KC_RCBR, KC_RBRC, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
-KC_TRNS, KC_TRNS, KC_LBRC, KC_LCBR, KC_LPRN, KC_AMPR, KC_EQL, KC_RPRN, KC_RCBR, KC_RBRC, KC_TRNS, KC_TRNS, KC_TRNS, A(KC_BSPC),
-KC_TRNS, OS_LCTL, OS_LALT, OS_LGUI, OS_LSFT, KC_TRNS, MSK_HME, MSK_BTM, MSK_TOP, MSK_END, KC_TRNS, KC_TRNS, KC_PENT,
-KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
+TERMNL,  KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   KC_F6,   KC_F7,   KC_F8,   KC_F9,   KC_F10,  KC_F11,  KC_F12,  KC_F13,     A(KC_DEL),
+KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, A(KC_BSPC),
+KC_TRNS, OS_LSFT, OS_LALT, OS_LGUI, OS_LCTL, KC_TRNS, MSK_HME, MSK_BTM, MSK_TOP, MSK_END, KC_TRNS, KC_TRNS, KC_PENT,
+KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_MINS, KC_EQL,  KC_PLUS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
 KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS
   ),
   [SYS] = LAYOUT_60_ansi_tsangan_split_bs_rshift(
@@ -125,7 +125,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
   return true;
 };
 
-uint16_t get_autoshift_timeout(uint16_t keycode, keyrecord_t *record) {
+/* uint16_t get_autoshift_timeout(uint16_t keycode, keyrecord_t *record) {
   switch (keycode) {
     case AUTO_SHIFT_NUMERIC:
       return 2 * get_generic_autoshift_timeout();
@@ -135,4 +135,4 @@ uint16_t get_autoshift_timeout(uint16_t keycode, keyrecord_t *record) {
     default:
       return get_generic_autoshift_timeout();
   };
-}
+} */
